@@ -38,7 +38,7 @@ object SayParser {
             } ?: if (t.contains(Regex("[\\u4e00-\\u9fff]"))) "CNY" else if (v >= 20_000) "KZT" else "USD"
             budget = Money.toKzt(v, cur, rates).takeIf { !it.isNaN() }
         }
-        val foundGames = games.filter { g -> (g.a + g.n.lowercase()).any { a -> a.length >= 3 && t.contains(a.lowercase()) } }
+        val foundGames = games.filter { g -> (g.a + g.n.lowercase()).any { a -> (a.length >= 3 || (a.length >= 2 && a.any { c -> c.code >= 0x3000 })) && t.contains(a.lowercase()) } }
         val plats = PLATFORM_WORDS.filter { it.first.containsMatchIn(t) }.map { it.second }.toMutableSet()
         if (3 in plats) plats.remove(4)
         val place = when {

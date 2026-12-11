@@ -46,7 +46,7 @@ fun DeviceCard(
             badge?.let { Pill(it, Modifier.align(Alignment.TopStart).padding(top = 4.dp), MaterialTheme.colorScheme.primary, MaterialTheme.colorScheme.onPrimary) }
         }
         Column(Modifier.padding(horizontal = 14.dp, vertical = 10.dp)) {
-            Text(d.title(), style = MaterialTheme.typography.titleMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            Text(d.title(), style = MaterialTheme.typography.titleMedium, maxLines = 2, minLines = 2, overflow = TextOverflow.Ellipsis)
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text("${d.brand} · ${d.year}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.weight(1f), maxLines = 1)
                 PowerMeter(Power.of(d), height = 14)

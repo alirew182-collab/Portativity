@@ -74,7 +74,7 @@ fun WhereToBuyScreen(vm: AppViewModel, nav: NavController, id: String, dvm: Deta
                                     if (store.proxy) Pill(stringResource(R.string.buy_needs_proxy), color = MaterialTheme.colorScheme.tertiaryContainer, onColor = MaterialTheme.colorScheme.onTertiaryContainer)
                                     if (store.days != "—") Pill(stringResource(R.string.buy_days, store.days), color = MaterialTheme.colorScheme.surfaceVariant, onColor = MaterialTheme.colorScheme.onSurfaceVariant)
                                 }
-                                if (store.warranty != "—") Text(stringResource(R.string.buy_risks, str("warranty_${store.warranty}"), if (store.returns == "none") stringResource(R.string.returns_none) else store.returns), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                if (store.warranty != "—") Text(stringResource(R.string.buy_risks, str("warranty_${store.warranty}"), when { store.returns == "none" -> stringResource(R.string.returns_none); store.returns == "seller" -> stringResource(R.string.returns_seller); store.returns.endsWith("d") -> stringResource(R.string.returns_days, store.returns.dropLast(1).toIntOrNull() ?: 0); else -> store.returns }), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                                 if (s?.affiliate == true && store.method.startsWith("api:")) Text(stringResource(R.string.buy_affiliate), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.primary)
                             }
                         },

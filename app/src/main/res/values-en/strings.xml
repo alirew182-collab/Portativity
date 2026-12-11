@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="app_name">Portativ</string>
     <string name="nav_home">Home</string>
     <string name="nav_pick">Pick</string>
     <string name="nav_catalog">Catalog</string>
@@ -30,10 +31,10 @@
     <string name="home_drops">Price drops in saved</string>
     <string name="home_news">News</string>
     <string name="home_quick_pick">Pick in a minute</string>
-    <string name="home_quick_pick_sub">6 questions and you get a list</string>
+    <string name="home_quick_pick_sub">8 short questions, then a ranked list</string>
     <string name="data_as_of">Data as of %1$s</string>
     <string name="data_offline">Offline — showing saved data</string>
-    <string name="data_seed">Built-in data. Prices are manufacturer MSRP (≈)</string>
+    <string name="data_seed">Built-in catalog, prices ≈ manufacturer list price</string>
     <string name="pick_mode_wizard">Wizard</string>
     <string name="pick_mode_platforms">Platforms</string>
     <string name="pick_mode_games">Games</string>
@@ -438,4 +439,6 @@
     <string name="news_empty">News will appear once connected to the server</string>
     <string name="deals_empty">Deals appear once the server has collected price history</string>
     <string name="attrib_text">Unbounded and Manrope fonts — SIL Open Font License 1.1 (Google Fonts). Icons — Material Symbols, Apache 2.0. Console silhouettes and animations are original. Chinese text uses the system Noto CJK font. Details in ATTRIBUTION.md in the repository.</string>
+    <string name="returns_days">%1$d days</string>
+    <string name="returns_seller">seller\'s policy</string>
 </resources>

@@ -77,9 +77,8 @@ fun HomeScreen(vm: AppViewModel, nav: NavController) {
                     }
                 }
             }
-            item { SectionTitle(stringResource(R.string.home_deals)) }
-            if (snap.deals.isEmpty()) item { Text(stringResource(R.string.deals_empty), Modifier.padding(horizontal = 20.dp), color = MaterialTheme.colorScheme.onSurfaceVariant) }
-            else item {
+            if (snap.deals.isNotEmpty()) item { SectionTitle(stringResource(R.string.home_deals)) }
+            if (snap.deals.isNotEmpty()) item {
                 LazyRow(contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     items(snap.deals, key = { it.deviceId }) { deal ->
                         val d = snap.device(deal.deviceId) ?: return@items

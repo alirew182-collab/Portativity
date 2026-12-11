@@ -31,10 +31,10 @@
     <string name="home_drops">Подешевело в избранном</string>
     <string name="home_news">Новости</string>
     <string name="home_quick_pick">Подобрать за минуту</string>
-    <string name="home_quick_pick_sub">6 вопросов — и готов список</string>
+    <string name="home_quick_pick_sub">8 коротких вопросов, ответ — список моделей</string>
     <string name="data_as_of">Данные на %1$s</string>
     <string name="data_offline">Нет сети — показываем сохранённые данные</string>
-    <string name="data_seed">Встроенные данные. Цены — по рекомендованным ценам производителей (≈)</string>
+    <string name="data_seed">Встроенный каталог, цены ≈ рекомендованные производителем</string>
     <string name="pick_mode_wizard">Мастер</string>
     <string name="pick_mode_platforms">Платформы</string>
     <string name="pick_mode_games">Игры</string>
@@ -439,4 +439,6 @@
     <string name="news_empty">Новости появятся после подключения к серверу</string>
     <string name="deals_empty">Сделки появятся, когда сервер соберёт историю цен</string>
     <string name="attrib_text">Шрифты Unbounded и Manrope — SIL Open Font License 1.1 (Google Fonts). Иконки — Material Symbols, Apache 2.0. Силуэты консолей и анимации — собственные. Китайский текст — системный шрифт Noto CJK. Подробно — ATTRIBUTION.md в репозитории.</string>
+    <string name="returns_days">%1$d дн.</string>
+    <string name="returns_seller">по правилам продавца</string>
 </resources>

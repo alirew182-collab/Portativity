@@ -25,7 +25,7 @@ def write(folder, mapping):
         attrs = ''
         if '%' in v and '%1$' not in v:
             attrs = ' formatted="false"'; v = v.replace('%%', '%')
-        if k == 'app_name' and folder != 'values': continue
+        if k == 'app_name' and folder not in ('values', 'values-en'): v = src['app_name'][1]
         lines.append(f'    <string name="{k}"{attrs}>{esc(v)}</string>')
     lines.append('</resources>')
     open(os.path.join(RES, folder, 'strings.xml'), 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
@@ -33,6 +33,6 @@ write('values', {k: v[0] for k, v in src.items()})
 write('values-en', {k: v[1] for k, v in src.items()})
 for lang, folder in (('zh', 'values-zh-rCN'), ('kk', 'values-kk')):
     tr = load(f'strings_{lang}.tsv')
-    m = {k: tr[k][0] for k in src if k in tr and tr[k][0].strip()}
+    m = {k: tr[k][0] for k in src if k in tr and tr[k][0].strip()}; m['app_name'] = src['app_name'][1]
     if m: write(folder, m)
     print(lang, len(m), '/', len(src))

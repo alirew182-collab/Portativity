@@ -30,10 +30,10 @@
     <string name="home_drops">收藏中价格下降</string>
     <string name="home_news">新闻</string>
     <string name="home_quick_pick">1分钟速选</string>
-    <string name="home_quick_pick_sub">6个问题，立刻得到清单</string>
+    <string name="home_quick_pick_sub">8 个小问题，得出排序清单</string>
     <string name="data_as_of">数据截至 %1$s</string>
     <string name="data_offline">离线模式 — 显示已保存数据</string>
-    <string name="data_seed">内置数据。价格为制造商建议零售价（≈）</string>
+    <string name="data_seed">内置目录，价格≈厂商建议零售价</string>
     <string name="pick_mode_wizard">向导</string>
     <string name="pick_mode_platforms">平台</string>
     <string name="pick_mode_games">游戏</string>
@@ -438,4 +438,7 @@
     <string name="news_empty">连接服务器后将显示新闻</string>
     <string name="deals_empty">服务器收集到价格历史后将显示优惠</string>
     <string name="attrib_text">Unbounded 和 Manrope 字体 — SIL Open Font License 1.1 (Google Fonts)。图标 — Material Symbols，Apache 2.0。主机轮廓和动画为原创。中文文本使用系统 Noto CJK 字体。详情请见仓库中的 ATTRIBUTION.md。</string>
+    <string name="returns_days">%1$d 天</string>
+    <string name="returns_seller">按卖家规定</string>
+    <string name="app_name">Portativ</string>
 </resources>

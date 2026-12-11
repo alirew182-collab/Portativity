@@ -518,3 +518,7 @@ news_empty	连接服务器后将显示新闻
 fps_stream	串流 ≈60
 warn_needs_flash	部分平台需要破解
 pick_flash	接受刷机/破解
+data_seed	内置目录，价格≈厂商建议零售价
+home_quick_pick_sub	8 个小问题，得出排序清单
+returns_days	%1$d 天
+returns_seller	按卖家规定

@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "seed": "node scripts/seed.mjs",
-    "dev": "npm run seed && wrangler d1 execute portativ --local --file=schema.sql && wrangler d1 execute portativ --local --file=seed.sql && wrangler dev",
+    "dev": "npm run seed && wrangler d1 execute portativ --env local --local --file=schema.sql && wrangler d1 execute portativ --env local --local --file=seed.sql && wrangler dev --env local",
     "deploy": "npm run seed && wrangler d1 execute portativ --remote --file=schema.sql && wrangler d1 execute portativ --remote --file=seed.sql && wrangler deploy",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"

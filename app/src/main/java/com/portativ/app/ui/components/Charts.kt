@@ -88,7 +88,7 @@ fun RadarChart(axes: List<String>, series: List<Pair<Color, List<Double>>>, modi
     val text = MaterialTheme.colorScheme.onSurfaceVariant
     Canvas(modifier) {
         val c = Offset(size.width / 2, size.height / 2)
-        val r = size.minDimension / 2 * 0.72f
+        val r = size.minDimension / 2 * 0.6f
         val n = axes.size
         fun pt(i: Int, k: Double) = Offset(c.x + (r * k * cos(-Math.PI / 2 + 2 * Math.PI * i / n)).toFloat(), c.y + (r * k * sin(-Math.PI / 2 + 2 * Math.PI * i / n)).toFloat())
         for (ring in 1..4) { val p = Path(); for (i in 0 until n) { val o = pt(i, ring / 4.0); if (i == 0) p.moveTo(o.x, o.y) else p.lineTo(o.x, o.y) }; p.close(); drawPath(p, grid, style = Stroke(1.5f)) }

@@ -18,7 +18,7 @@ import com.portativ.app.R
 
 // «Витрина магазина игрушек»: сочные цвета корпусов + жёлтый ценник-стикер.
 object Toy {
-    val Red = Color(0xFFE8412C); val Coral = Color(0xFFFF6B57); val Sky = Color(0xFF1976D2); val Cyan = Color(0xFF4DD0E1)
+    val Red = Color(0xFFD23A25); val Coral = Color(0xFFFF6B57); val Sky = Color(0xFF1976D2); val Cyan = Color(0xFF4DD0E1)
     val Sun = Color(0xFFFFC531); val SunDark = Color(0xFFFFD54F); val Mint = Color(0xFF2EB67D); val Grape = Color(0xFF7C4DFF)
     val Cream = Color(0xFFFFF8EE); val Ink = Color(0xFF12131A); val InkSurface = Color(0xFF1C1E28)
     val Shells = listOf(Color(0xFFE8412C), Color(0xFF1E88E5), Color(0xFF2EB67D), Color(0xFF7C4DFF), Color(0xFFFF8F00), Color(0xFF00ACC1), Color(0xFFD81B60), Color(0xFF546E7A), Color(0xFF43A047), Color(0xFFF4511E))
