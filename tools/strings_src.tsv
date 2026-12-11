@@ -1,0 +1,439 @@
+app_name	Портатив	Portativ
+nav_home	Главная	Home
+nav_pick	Подбор	Pick
+nav_catalog	Каталог	Catalog
+nav_favorites	Избранное	Saved
+nav_more	Ещё	More
+action_back	Назад	Back
+action_skip	Пропустить	Skip
+action_next	Далее	Next
+action_done	Готово	Done
+action_retry	Повторить	Retry
+action_compare	Сравнить	Compare
+action_save	Сохранить	Save
+action_open	Открыть	Open
+action_share	Поделиться	Share
+action_clear	Очистить	Clear
+action_edit	Изменить	Edit
+action_all	Все	All
+onb_title	Добро пожаловать в Портатив	Welcome to Portativ
+onb_subtitle	Найдём портативку, которая потянет именно ваши игры, и покажем, где она дешевле.	We will find a handheld that runs your games and show where it is cheapest.
+onb_language	Язык	Language
+onb_country	Страна	Country
+onb_currency	Валюта	Currency
+onb_start	Начать	Start
+home_hello	Что сегодня ищем?	What are we looking for today?
+home_for_you	Подобрано для вас	Picked for you
+home_deals	Лучшие сделки дня	Today\'s best deals
+home_new	Новинки	New arrivals
+home_drops	Подешевело в избранном	Price drops in saved
+home_news	Новости	News
+home_quick_pick	Подобрать за минуту	Pick in a minute
+home_quick_pick_sub	6 вопросов — и готов список	6 questions and you get a list
+data_as_of	Данные на %1$s	Data as of %1$s
+data_offline	Нет сети — показываем сохранённые данные	Offline — showing saved data
+data_seed	Встроенные данные. Цены — по рекомендованным ценам производителей (≈)	Built-in data. Prices are manufacturer MSRP (≈)
+pick_mode_wizard	Мастер	Wizard
+pick_mode_platforms	Платформы	Platforms
+pick_mode_games	Игры	Games
+pick_mode_say	Скажи словами	Say it
+pick_budget	Бюджет	Budget
+pick_budget_value	до %1$s	up to %1$s
+pick_priority	Приоритет	Priority
+priority_cheap	Дешевле	Cheaper
+priority_balance	Баланс	Balance
+priority_max	Максимум	Maximum
+pick_size	Размер	Size
+size_any	Любой	Any
+size_pocket	Карманный	Pocket
+size_medium	Средний	Medium
+size_large	Большой	Large
+pick_tv	Нужен выход на ТВ	Need TV output
+pick_kid	Для ребёнка	For a kid
+pick_flash	Готов перепрошивать	OK with custom firmware
+pick_used	Рассматриваю б/у	Consider used
+pick_buy_mode	Где покупаю	Where I buy
+buy_kz	В Казахстане	In Kazakhstan
+buy_china	Из Китая	From China
+buy_used	Б/у	Used
+buy_abroad	За границей	Abroad
+pick_results	Результаты	Results
+pick_match	Совпадение %1$d%%	%1$d%% match
+pick_why	Почему подходит	Why it fits
+pick_warnings	Обратите внимание	Heads-up
+pick_more_money	Если добавить %1$s	If you add %1$s
+pick_pair	Лучшая пара	Best pair
+pick_pair_sub	Одна консоль не закрывает всё — эти две вместе покрывают %1$d%% ваших платформ за %2$s	One device cannot cover everything — these two together cover %1$d%% of your platforms for %2$s
+pick_upgrade	У меня уже есть…	I already have…
+pick_upgrade_sub	Что докупить, чтобы закрыть остальное	What to add to cover the rest
+pick_vs_second	Чем отличается от №2	How it differs from #2
+pick_empty	Выберите хотя бы одну платформу или игру	Choose at least one platform or game
+pick_select_platforms	Во что хотите играть?	What do you want to play?
+pick_select_games	Выберите игры	Choose games
+pick_say_hint	Например: хочу Zelda и GTA 5 в метро до 200 тысяч тенге	For example: I want Zelda and GTA 5 on the subway under $400
+pick_say_understood	Как я понял	What I understood
+pick_say_go	Подобрать	Find
+pick_owned_none	Ничего нет	Nothing yet
+wiz_q_play	Во что играете?	What do you play?
+wiz_q_where	Где чаще играете?	Where do you play most?
+wiz_where_home	Дома у ТВ	At home on TV
+wiz_where_commute	В дороге	On the go
+wiz_where_bed	В кровати	In bed
+wiz_q_hours	Сколько часов без зарядки?	How many hours without charging?
+wiz_hours_2	1–2 часа	1–2 hours
+wiz_hours_4	3–5 часов	3–5 hours
+wiz_hours_8	6+ часов	6+ hours
+wiz_q_hands	Размер рук	Hand size
+wiz_hands_small	Небольшие	Small
+wiz_hands_normal	Обычные	Average
+wiz_hands_big	Большие	Large
+wiz_q_quiet	Важны тишина и нагрев?	Do noise and heat matter?
+wiz_quiet_yes	Да, важно	Yes, they matter
+wiz_quiet_no	Неважно	Doesn\'t matter
+wiz_q_who	Для кого?	Who is it for?
+wiz_who_me	Для себя	For me
+wiz_who_kid	Для ребёнка	For a kid
+wiz_q_budget	Бюджет	Budget
+wiz_q_setup	Готовы настраивать?	Ready to tinker?
+wiz_setup_yes	Да, люблю настраивать	Yes, I like tinkering
+wiz_setup_no	Хочу, чтобы просто работало	I want it to just work
+wiz_swipe	Свайп или нажмите на вариант	Swipe or tap an option
+wiz_step	Шаг %1$d из %2$d	Step %1$d of %2$d
+catalog_search	Поиск: Retroid, 掌机, Свитч…	Search: Retroid, 掌机, Switch…
+catalog_filters	Фильтры	Filters
+catalog_sort	Сортировка	Sort
+sort_power	Мощность	Power
+sort_price	Цена	Price
+sort_value	Мощность за деньги	Power per money
+sort_new	Новизна	Newest
+sort_weight	Вес	Weight
+sort_battery	Батарея	Battery
+filter_type	Тип	Type
+filter_os	ОС	OS
+filter_tv	С ТВ-выходом	With TV output
+filter_firmware	Можно перепрошить	Moddable
+filter_in_stock	В продаже	On sale
+filter_ships_kz	Доставляют в Казахстан	Ships to Kazakhstan
+filter_max_price	Цена до %1$s	Price up to %1$s
+filter_min_power	Мощность от %1$d	Power from %1$d
+catalog_count	%1$d моделей	%1$d models
+catalog_empty	Ничего не нашлось. Попробуйте убрать фильтры	Nothing found. Try removing filters
+cat_pc	ПК-портативки	PC handhelds
+cat_nintendo	Nintendo	Nintendo
+cat_sony	Sony	Sony
+cat_android	Android	Android
+cat_linux	Linux-ретро	Linux retro
+cat_fpga	FPGA	FPGA
+cat_other	Другое	Other
+status_sale	В продаже	On sale
+status_discontinued	Снят с производства	Discontinued
+status_used	Только б/у	Used only
+detail_power	Мощность	Power
+detail_power_explain	≈ %1$d из 10: индекс %2$d (Steam Deck = 100)	≈ %1$d of 10: index %2$d (Steam Deck = 100)
+detail_power_streaming	Стриминговое устройство — играет то, что запущено на PS5	Streaming device — plays what runs on your PS5
+detail_power_fpga	FPGA: точная аппаратная эмуляция, мощность не сравнима	FPGA: accurate hardware emulation, power is not comparable
+detail_runs	Что тянет	What it runs
+detail_specs	Характеристики	Specs
+detail_where_buy	Где купить	Where to buy
+detail_history	История цены	Price history
+detail_firmware	Прошивка	Firmware
+detail_pros	Плюсы	Pros
+detail_cons	Минусы	Cons
+detail_fits	Кому подходит	Good for
+detail_not_fits	Кому не подходит	Not for
+detail_similar	Похожие	Similar
+detail_sources	Источники	Sources
+detail_checked	проверено %1$s	checked %1$s
+detail_estimate	≈ оценка	≈ estimate
+detail_from	от %1$s	from %1$s
+detail_msrp	Рекомендованная цена	MSRP
+detail_variants	Варианты	Variants
+detail_ease	Простота	Ease of use
+detail_track	Следить за ценой	Track price
+detail_tracking	Слежу за ценой	Tracking price
+spec_chip	Чип	Chip
+spec_ram	ОЗУ	RAM
+spec_storage	Память	Storage
+spec_screen	Экран	Screen
+spec_weight	Вес	Weight
+spec_battery	Батарея	Battery
+spec_runtime	Время работы	Runtime
+spec_tv	ТВ-выход	TV output
+spec_os	ОС	OS
+spec_year	Год	Year
+spec_brand	Производитель	Brand
+unit_gb	%1$s ГБ	%1$s GB
+unit_g	%1$d г	%1$d g
+unit_wh	%1$s Вт·ч	%1$s Wh
+unit_mah	%1$d мА·ч	%1$d mAh
+unit_hours	%1$s ч	%1$s h
+unit_inch	%1$s″	%1$s″
+unit_hz	%1$d Гц	%1$d Hz
+yes	Да	Yes
+no	Нет	No
+unknown	Не проверено	Not verified
+score_2	Отлично	Great
+score_1	Частично	Partly
+score_0	Нет	No
+pf_pc_aaa	Новые ПК-игры AAA	New AAA PC games
+pf_pc_indie	Инди и старые ПК-игры	Indie and older PC games
+pf_gamepass	Xbox Game Pass	Xbox Game Pass
+pf_switch2	Игры Switch 2	Switch 2 games
+pf_switch1	Игры Switch 1	Switch 1 games
+pf_retro	NES / SNES / Sega / GBA	NES / SNES / Sega / GBA
+pf_ps1	PS1	PS1
+pf_n64_dc_psp	N64 / Dreamcast / PSP	N64 / Dreamcast / PSP
+pf_ds_3ds	DS / 3DS	DS / 3DS
+pf_ps2_gc_wii	PS2 / GameCube / Wii	PS2 / GameCube / Wii
+pf_vita	PS Vita	PS Vita
+pf_ps3_x360	PS3 / Xbox 360	PS3 / Xbox 360
+pf_ps5_stream	Стрим с PS5	PS5 streaming
+pf_android	Android-игры	Android games
+note_native	нативно	native
+note_emulator	через эмулятор	via emulator
+note_stream	через стриминг	via streaming
+note_cloud	через облако	via cloud
+note_official	официальные сервисы	official services
+note_partial	не все игры, нужна настройка	not all games, setup needed
+note_none	не поддерживается	not supported
+fw_yes	Да	Yes
+fw_modchip	С модчипом	With modchip
+fw_partial	Частично	Partly
+fw_no	Нельзя	No
+fw_m_open	Система открыта: можно ставить свои оболочки и ОС без взлома.	Open system: you can install launchers and OSes without hacking.
+fw_m_modchip	Нужна установка модчипа (пайка). Риск повредить консоль и потерять гарантию, бан онлайна.	Requires a soldered modchip. Risk of damage, voided warranty and online ban.
+fw_m_rcm	Ранние ревизии 2017–2018 взламываются программно (RCM), поздние — только модчипом. Проверяйте серийный номер.	Early 2017–2018 revisions are software-exploitable (RCM), later ones need a modchip. Check the serial number.
+fw_m_exploit	Программный эксплойт по гайду сообщества. Риск «кирпича» при ошибке; онлайн-сервисы могут быть закрыты.	Software exploit following a community guide. Risk of bricking on mistakes; online services may be closed.
+fw_m_locked	Официальных и безопасных способов нет. Не рекомендуем.	No official or safe methods. Not recommended.
+fw_m_limited	Загрузчик закрыт; можно ставить приложения, но не другую ОС.	Locked bootloader; apps can be installed but not another OS.
+fw_warning	Прошивка — на ваш страх и риск. Используйте только свои копии игр. Мы не даём ссылки на пиратские ресурсы.	Modding is at your own risk. Use only games you own. We never link to piracy.
+fw_guide	Гайд сообщества	Community guide
+fw_screen_title	Прошивки и моды	Firmware and mods
+buy_group_kz	Казахстан	Kazakhstan
+buy_group_cn	Китай	China
+buy_group_ru	Россия	Russia
+buy_group_us	США	USA
+buy_group_eu	Европа	Europe
+buy_group_jpkr	Япония и Корея	Japan and Korea
+buy_group_other	Другие	Others
+buy_found	Найдена цена	Price found
+buy_search	Поиск в магазине	Store search
+buy_checked_ago	проверено %1$d ч назад	checked %1$d h ago
+buy_cheapest	Дешевле всех	Cheapest
+buy_total	Под ключ ≈ %1$s	Landed ≈ %1$s
+buy_ships_kz	Доставка в КЗ	Ships to KZ
+buy_needs_proxy	Через посредника	Via forwarder
+buy_days	%1$s дн.	%1$s days
+buy_affiliate	партнёрская ссылка	affiliate link
+buy_proxy_guide_title	Как заказать через посредника	How to order via a forwarder
+buy_proxy_guide	1) Найдите товар и скопируйте ссылку. 2) Вставьте её в сервис посредника и оплатите товар + комиссию. 3) Посредник получит посылку на склад в Китае, проверит и отправит в Казахстан. 4) Оплатите доставку и при необходимости пошлину. Проверяйте рейтинг продавца и наличие гарантии.	1) Find the item and copy the link. 2) Paste it into a forwarder service and pay item + fee. 3) The forwarder receives it at a warehouse, checks it and ships to Kazakhstan. 4) Pay shipping and duty if any. Check seller rating and warranty.
+buy_risks	Риски: гарантия %1$s, возврат %2$s	Risks: warranty %1$s, returns %2$s
+warranty_official	официальная	official
+warranty_seller	от продавца	from seller
+warranty_none	нет	none
+returns_none	нет	none
+buy_no_offers	Свежих цен пока нет — откройте поиск в магазине	No fresh prices yet — open the store search
+history_median30	Медиана 30 дней	30-day median
+history_median90	Медиана 90 дней	90-day median
+history_below	Ниже обычного	Below usual
+history_empty	История появится после нескольких сборов цен	History appears after several price checks
+compare_title	Сравнение	Compare
+compare_only_diff	Только различия	Only differences
+compare_pick	Добавьте 2–4 модели из каталога	Add 2–4 models from the catalog
+compare_verdict	Итог	Verdict
+compare_best_for	%1$s — лучший по: %2$s	%1$s is best at: %2$s
+chart_title	Мощность против цены	Power vs price
+chart_hint	Левее и выше — выгоднее	Up and left is better value
+fav_title	Избранное	Saved
+fav_empty	Добавляйте модели сердечком — пришлём уведомление, когда цена упадёт	Save models with the heart — we will notify you when the price drops
+fav_target	Уведомить, когда цена ниже %1$s	Notify when below %1$s
+calc_title	Калькулятор «под ключ»	Landed cost calculator
+calc_price	Цена товара	Item price
+calc_from	Откуда	From
+calc_weight	Вес, кг	Weight, kg
+calc_proxy	Посредник, %	Forwarder, %
+calc_proxy_fixed	Фикс. комиссия	Fixed fee
+calc_shipping	Своя доставка	Own shipping
+calc_shipping_auto	Авто (≈ по весу)	Auto (≈ by weight)
+calc_item	Товар	Item
+calc_ship	Доставка	Shipping
+calc_proxy_fee	Посредник	Forwarder
+calc_duty	Пошлина	Duty
+calc_vat	НДС	VAT
+calc_total	Итого	Total
+calc_rules	Правила ввоза: %1$s (проверено %2$s). Уточняйте на kgd.gov.kz	Import rules: %1$s (checked %2$s). Verify at kgd.gov.kz
+settings_title	Настройки	Settings
+settings_language	Язык	Language
+settings_currency	Валюта	Currency
+settings_country	Страна доставки	Delivery country
+settings_theme	Тема	Theme
+theme_system	Как в системе	System
+theme_light	Светлая	Light
+theme_dark	Тёмная	Dark
+settings_dynamic	Цвета Material You	Material You colors
+settings_refresh	Обновлять данные	Refresh data
+refresh_6	каждые 6 ч	every 6 h
+refresh_12	каждые 12 ч	every 12 h
+refresh_24	раз в сутки	daily
+settings_notifications	Уведомления о ценах	Price notifications
+settings_affiliate	Партнёрские ссылки	Affiliate links
+settings_affiliate_sub	Помогают проекту; всегда помечены	Support the project; always labeled
+settings_analytics	Анонимная статистика	Anonymous analytics
+settings_analytics_sub	Без личных данных, можно отключить	No personal data, can be disabled
+settings_how	Как мы считаем	How we calculate
+settings_sources	Источники	Sources
+settings_privacy	Конфиденциальность	Privacy
+settings_cache	Очистить кэш	Clear cache
+settings_cache_done	Кэш очищен	Cache cleared
+settings_firmware	Справочник прошивок	Firmware guide
+settings_calculator	Калькулятор «под ключ»	Landed cost calculator
+settings_chart	График «мощность/цена»	Power/price chart
+settings_compare	Сравнение	Compare
+settings_attribution	Лицензии и авторы	Licenses and credits
+settings_reduce_motion	Анимации отключены системной настройкой	Animations are off by system setting
+how_title	Как мы считаем	How we calculate
+how_power	Мощность 1–10 = round(10 × √(индекс / 300)), где индекс — относительная производительность GPU (Steam Deck = 100) по публичным 3DMark Wild Life Extreme / Time Spy и FPS из обзоров. Корень сглаживает разрыв между ретро-портативками и топовыми ПК.	Power 1–10 = round(10 × √(index / 300)), where index is relative GPU performance (Steam Deck = 100) from public 3DMark Wild Life Extreme / Time Spy results and review FPS. The square root smooths the gap between retro devices and top PCs.
+how_match	Совпадение = 60%% покрытие ваших платформ/игр + 15%% цена в бюджете + 10%% размер + 15%% ТВ, батарея, простота, тишина. Жёсткие условия (ТВ, ребёнок, без прошивки) снижают оценку и дают предупреждение.	Match = 60%% coverage of your platforms/games + 15%% price within budget + 10%% size + 15%% TV, battery, ease, noise. Hard requirements (TV, kid, no modding) reduce the score and add a warning.
+how_price	Итоговая цена = цена + доставка в Казахстан + посредник (Taobao, Pinduoduo, 1688, Xianyu, Mercari и др.) + пошлина сверх лимита. Курсы — Национальный банк РК, резерв — ЦБ РФ, сверка — ЕЦБ.	Landed price = price + shipping to Kazakhstan + forwarder (Taobao, Pinduoduo, 1688, Xianyu, Mercari etc.) + duty above the limit. Rates from the National Bank of Kazakhstan, fallback Bank of Russia, cross-checked with the ECB.
+how_fps	FPS в играх — оценка ≈ 30 × (индекс консоли / требование игры), не больше 120. Для Nintendo на своих консолях — «нативно».	Game FPS ≈ 30 × (device index / game requirement), capped at 120. Nintendo games on Nintendo hardware are “native”.
+privacy_text	Портатив не требует аккаунта и не собирает личные данные. Избранное и настройки хранятся только на устройстве. Если включена анонимная статистика, отправляются только обезличенные счётчики экранов без идентификаторов. Ссылки в магазины открываются в браузере или приложении магазина — их политика действует отдельно.	Portativ needs no account and collects no personal data. Saved items and settings stay on your device. If anonymous analytics is on, only anonymous screen counters without identifiers are sent. Store links open in a browser or the store app — their own policies apply.
+sources_title	Источники данных	Data sources
+empty_generic	Пока пусто	Nothing here yet
+error_generic	Не удалось загрузить. Показываем сохранённое	Could not load. Showing saved data
+notif_channel	Цены	Prices
+notif_drop_title	%1$s подешевел	%1$s got cheaper
+notif_drop_text	Сейчас %1$s в %2$s	Now %1$s at %2$s
+widget_name	Портатив: цены	Portativ: prices
+widget_empty	Добавьте модели в избранное	Add models to saved
+widget_best	Лучшая цена	Best price
+cd_favorite	В избранное	Save
+cd_unfavorite	Убрать из избранного	Remove from saved
+cd_compare	Добавить к сравнению	Add to compare
+cd_power	Мощность %1$d из 10	Power %1$d of 10
+cd_silhouette	Силуэт %1$s	%1$s silhouette
+pro_oled	OLED-экран	OLED screen
+pro_steamos	SteamOS: быстрый сон, удобно	SteamOS: fast sleep, easy
+pro_value	Много за свои деньги	Great value
+pro_battery	Долгая батарея	Long battery
+pro_sleep	Мгновенный сон и продолжение	Instant sleep and resume
+pro_community	Большое сообщество	Big community
+pro_cheap	Дёшево	Cheap
+pro_gamepass	Game Pass и Xbox-приложение	Game Pass and Xbox app
+pro_all_launchers	Все ПК-лаунчеры (Steam, Epic, GOG)	All PC launchers (Steam, Epic, GOG)
+pro_hz120	Плавный экран 120+ Гц	Smooth 120+ Hz screen
+pro_ergonomic	Удобная хватка	Comfortable grip
+pro_power	Очень мощная	Very powerful
+pro_haptics	Отличная вибрация и звук	Great haptics and sound
+pro_big_screen	Большой экран	Big screen
+pro_detach	Съёмные контроллеры	Detachable controllers
+pro_vrr	VRR: без разрывов кадра	VRR: no screen tearing
+pro_modular	Модульная конструкция	Modular design
+pro_keyboard	Встроенная клавиатура	Built-in keyboard
+pro_pocket	Влезает в карман	Fits in a pocket
+pro_light	Лёгкая	Lightweight
+pro_exclusives	Эксклюзивы	Exclusives
+pro_tv	Удобно играть на ТВ	Easy TV play
+pro_kid_friendly	Подходит детям	Kid-friendly
+pro_open_fw	Легко ставить свою прошивку	Easy custom firmware
+pro_dual_screen	Два экрана	Two screens
+pro_clamshell	Раскладушка	Clamshell
+pro_ps_remote	Стрим с PS5 без задержек по Wi-Fi	Low-latency PS5 streaming over Wi-Fi
+pro_emu_power	Тянет эмуляцию до PS2/Switch	Emulates up to PS2/Switch
+pro_android_apps	Все Android-приложения	All Android apps
+pro_4x3	Экран 4:3 для ретро	4:3 screen for retro
+pro_gba_style	Форма как у GBA	GBA-style form
+pro_cartridges	Играет с оригинальных картриджей	Plays original cartridges
+pro_bright	Очень чёткий экран	Very sharp screen
+pro_fpga_accuracy	Точность FPGA	FPGA accuracy
+pro_premium_build	Премиальная сборка	Premium build
+pro_unique	Уникальные игры и заводная ручка	Unique games and a crank
+pro_indie_exclusives	Эксклюзивные инди	Exclusive indies
+pro_sdk_free	Бесплатный SDK для своих игр	Free SDK for your own games
+con_aaa_low	Новые AAA — на низких	New AAA on low settings
+con_no_gamepass_native	Game Pass — только облако	Game Pass only via cloud
+con_lcd_dim	Тусклый экран	Dim screen
+con_battery_short	Короткая батарея	Short battery life
+con_used_only	Только б/у	Used only
+con_windows_ux	Windows неудобна с геймпадом	Windows is clunky with a gamepad
+con_pricey	Дорого	Expensive
+con_heavy	Тяжёлая	Heavy
+con_bulky	Громоздкая	Bulky
+con_import_only	Только импорт	Import only
+con_no_pc	Не запускает ПК-игры	No PC games
+con_games_pricey	Дорогие игры	Expensive games
+con_weak_3d	Слабая в 3D	Weak in 3D
+con_res_low	Низкое разрешение	Low resolution
+con_no_tv	Нет выхода на ТВ	No TV output
+con_no_detach	Контроллеры не снимаются	Non-detachable controllers
+con_risk_fw	Риск при прошивке	Modding risk
+con_no_3d	Нет 3D-эффекта	No 3D effect
+con_streaming_only	Только стриминг с PS5	PS5 streaming only
+con_wifi_needed	Нужен хороший Wi-Fi	Needs good Wi-Fi
+con_ram_price	Цены растут из-за дефицита памяти	Prices rising due to memory shortage
+con_ps2_partial	PS2 — не всё	PS2 — not everything
+con_small_screen	Маленький экран	Small screen
+con_old_android	Старый Android	Old Android
+con_no_android	Нет Android-приложений	No Android apps
+con_setup_needed	Нужна настройка	Setup needed
+con_only_2d	Только 2D-эпоха	2D era only
+con_dock_extra	Док продаётся отдельно	Dock sold separately
+con_only_gb	Только Game Boy / Color	Game Boy / Color only
+con_only_exclusives	Только свои игры	Own games only
+con_no_backlight	Нет подсветки экрана	No backlight
+reason_covers	Тянет: %1$s	Runs: %1$s
+reason_budget	Укладывается в бюджет: %1$s	Within budget: %1$s
+reason_size	Подходящий размер: %1$s″, %2$s	Right size: %1$s″, %2$s
+reason_tv	Есть выход на ТВ	Has TV output
+reason_battery	Батарея: %1$s	Battery: %1$s
+reason_easy	Просто в использовании	Easy to use
+reason_power	Мощность %1$d/10	Power %1$d/10
+reason_games	Игры: %1$s	Games: %1$s
+warn_over_budget	Дороже бюджета на %1$s	Over budget by %1$s
+warn_partial	Частично: %1$s	Partly: %1$s
+warn_missing	Не тянет: %1$s	Cannot run: %1$s
+warn_no_tv	Нет выхода на ТВ	No TV output
+warn_kid	Сложновата для ребёнка	A bit complex for a kid
+warn_needs_flash	Для части платформ нужна прошивка	Some platforms need modding
+warn_used	Покупка б/у: проверяйте состояние	Buying used: check condition
+warn_import	Покупка из-за рубежа: дольше и без местной гарантии	Imported: slower, no local warranty
+warn_heavy	Тяжёлая для игры в кровати или в дороге	Heavy for bed or travel
+warn_battery	Батареи может не хватить на %1$s	Battery may not last %1$s
+warn_noisy	Может шуметь и греться	May be noisy and hot
+diff_cheaper	дешевле на %1$s	cheaper by %1$s
+diff_pricier	дороже на %1$s	pricier by %1$s
+diff_stronger	мощнее на %1$d	stronger by %1$d
+diff_weaker	слабее на %1$d	weaker by %1$d
+diff_lighter	легче на %1$d г	lighter by %1$d g
+diff_heavier	тяжелее на %1$d г	heavier by %1$d g
+diff_bigger	экран больше на %1$s″	screen bigger by %1$s″
+diff_smaller	экран меньше на %1$s″	screen smaller by %1$s″
+fps_native	нативно	native
+fps_stream	стрим ≈60	stream ≈60
+fps_value	≈%1$d FPS	≈%1$d FPS
+fps_no	не потянет	won\'t run
+fit_who_pc	Тем, кто хочет библиотеку Steam/Xbox в дороге	Those who want their Steam/Xbox library on the go
+fit_who_retro	Любителям ретро и эмуляции	Retro and emulation fans
+fit_who_nintendo	Фанатам игр Nintendo и семьям	Nintendo fans and families
+fit_who_stream	Владельцам PS5	PS5 owners
+fit_who_pocket	Тем, кто играет в дороге	Commuters
+fit_who_budget	Тем, у кого ограниченный бюджет	Tight budgets
+fit_who_tv	Тем, кто хочет играть и на ТВ	Those who also play on TV
+notfit_heavy	Тем, кто играет лёжа или в дороге	Those who play lying down or on the go
+notfit_pricey	Тем, кто хочет сэкономить	Those who want to save money
+notfit_weak	Тем, кто ждёт новых AAA-игр	Those expecting new AAA games
+notfit_nopc	Тем, у кого библиотека в Steam	Those with a Steam library
+notfit_stream	Тем, у кого нет PS5	Those without a PS5
+notfit_setup	Тем, кто не хочет ничего настраивать	Those who do not want to tinker
+country_kz	Казахстан	Kazakhstan
+country_ru	Россия	Russia
+country_us	США	USA
+country_cn	Китай	China
+country_de	Германия	Germany
+country_other	Другая	Other
+lang_ru	Русский	Русский
+lang_en	English	English
+lang_zh	中文	中文
+lang_kk	Қазақша	Қазақша
+news_empty	Новости появятся после подключения к серверу	News will appear once connected to the server
+deals_empty	Сделки появятся, когда сервер соберёт историю цен	Deals appear once the server has collected price history
+attrib_text	Шрифты Unbounded и Manrope — SIL Open Font License 1.1 (Google Fonts). Иконки — Material Symbols, Apache 2.0. Силуэты консолей и анимации — собственные. Китайский текст — системный шрифт Noto CJK. Подробно — ATTRIBUTION.md в репозитории.	Unbounded and Manrope fonts — SIL Open Font License 1.1 (Google Fonts). Icons — Material Symbols, Apache 2.0. Console silhouettes and animations are original. Chinese text uses the system Noto CJK font. Details in ATTRIBUTION.md in the repository.

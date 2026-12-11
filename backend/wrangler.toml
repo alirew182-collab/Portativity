@@ -1,0 +1,31 @@
+name = "portativ-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "portativ"
+database_id = "REPLACE_WITH_ID_FROM_wrangler_d1_create"
+
+# Открытые модели Cloudflare Workers AI (bge-m3, Qwen) — бесплатная дневная квота
+[ai]
+binding = "AI"
+
+[triggers]
+crons = ["0 */6 * * *", "30 2 * * *", "15 * * * *", "45 3 * * 1"]
+
+[vars]
+USER_AGENT = "PortativBot/1.0 (+price research; respects robots.txt)"
+CRAWL_DELAY_MS = "3000"
+# Секреты (wrangler secret put ...): BESTBUY_KEY, EBAY_CLIENT_ID, EBAY_CLIENT_SECRET, ALI_APP_KEY, ALI_APP_SECRET, ALI_TRACKING_ID, ADMIN_TOKEN
+
+# Локальный запуск без аккаунта Cloudflare: npx wrangler dev --env local
+[env.local]
+[[env.local.d1_databases]]
+binding = "DB"
+database_name = "portativ"
+database_id = "local"
+[env.local.vars]
+USER_AGENT = "PortativBot/1.0 (+price research; respects robots.txt)"
+CRAWL_DELAY_MS = "3000"

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Бағыт</string>
+    <string name="nav_pick">Таңда</string>
+    <string name="nav_catalog">Каталог</string>
+    <string name="nav_favorites">Сақталған</string>
+    <string name="nav_more">Да</string>
+    <string name="action_back">Артық</string>
+    <string name="action_skip">Жылдам</string>
+    <string name="action_next">Келесі</string>
+    <string name="action_done">Бітінді</string>
+    <string name="action_retry">Қайтала</string>
+    <string name="action_compare">Салыстыру</string>
+    <string name="action_save">Сақтау</string>
+    <string name="action_open">Open</string>
+    <string name="action_share">Share</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_all">All</string>
+    <string name="onb_title">Қошқарыс, Portativ!</string>
+    <string name="onb_subtitle">Сізде ойнайтын ойнайтын құрылғыны табамыз және оның қалай деше болатындығын көрсетеміз.</string>
+    <string name="onb_language">Тіл</string>
+    <string name="onb_country">Қалалар</string>
+    <string name="onb_currency">Құн</string>
+    <string name="onb_start">Бастау</string>
+    <string name="home_hello">Бүгін не іздеу керек?</string>
+    <string name="home_for_you">Сіз үшін таңдалды</string>
+    <string name="home_deals">Бүгінгі жақсы құн</string>
+    <string name="home_new">Жаңа келіп жеткен</string>
+    <string name="home_drops">Сақталғанда құн түседі</string>
+    <string name="home_news">Хабарлар</string>
+    <string name="home_quick_pick">Бір минутта таңда</string>
+    <string name="home_quick_pick_sub">6 сұрақ және жиынтық түседі</string>
+    <string name="data_as_of">Берілген деректер %1$s</string>
+    <string name="data_offline">Жоқ — сақталған деректер көрсетіледі</string>
+    <string name="data_seed">Жасалған деректер. Құн — өндіріс құндары (≈)</string>
+    <string name="pick_mode_wizard">Мастер</string>
+    <string name="pick_mode_platforms">Платформалар</string>
+</resources>

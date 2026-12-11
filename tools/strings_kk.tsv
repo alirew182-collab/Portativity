@@ -1,0 +1,96 @@
+nav_home	Бағыт
+nav_pick	Таңда
+nav_catalog	Каталог
+nav_favorites	Сақталған
+nav_more	Да
+action_back	Артық
+action_skip	Жылдам
+action_next	Келесі
+action_done	Бітінді
+action_retry	Қайтала
+action_compare	Салыстыру
+action_save	Сақтау
+action_open	Open
+action_share	Share
+action_clear	Clear
+action_edit	Edit
+action_all	All
+onb_title	Қошқарыс, Portativ!
+onb_subtitle	Сізде ойнайтын ойнайтын құрылғыны табамыз және оның қалай деше болатындығын көрсетеміз.
+onb_language	Тіл
+onb_country	Қалалар
+onb_currency	Құн
+onb_start	Бастау
+home_hello	Бүгін не іздеу керек?
+home_for_you	Сіз үшін таңдалды
+home_deals	Бүгінгі жақсы құн
+home_new	Жаңа келіп жеткен
+home_drops	Сақталғанда құн түседі
+home_news	Хабарлар
+home_quick_pick	Бір минутта таңда
+home_quick_pick_sub	6 сұрақ және жиынтық түседі
+data_as_of	Берілген деректер %1$s
+data_offline	Жоқ — сақталған деректер көрсетіледі
+data_seed	Жасалған деректер. Құн — өндіріс құндары (≈)
+pick_mode_wizard	Мастер
+pick_mode_platforms	Платформалар
+pick_mode_games	Игры
+pick_mode_say	Скажи
+pick_budget	Бюджет
+pick_budget_value	до %1$s
+pick_priority	Приоритет
+priority_cheap	Дешевле
+priority_balance	Баланс
+priority_max	Максимум
+pick_size	Размер
+size_any	Любой
+size_pocket	Карманный
+size_medium	Средний
+size_large	Бүкіл
+pick_tv	Телевизорға шығу керек
+pick_kid	Баланың үшін
+pick_flash	Сынап қолдануға тиіс
+pick_used	Қолданылғанын қарастыру
+pick_buy_mode	Бірінші қайда сатып алу
+buy_kz	Қазақстанда
+buy_china	Китейден
+buy_used	Қолданылған
+buy_abroad	Жерден
+pick_results	Нәтижелер
+pick_match	Әрекет %1$d%%
+pick_why	Негізгі себебі
+pick_warnings	Қағидалар
+pick_more_money	Егер %1$s қосылса
+pick_pair	Ең жақсы жұп
+pick_pair_sub	Бір құрылғы барлықты қамтамасыз етпейді — бір-бірінің қосылуы %1$d%% платформасын %2$s үшін қамтамасыз етеді
+pick_upgrade	Менің орнында қалай
+pick_upgrade_sub	Қалай қосу керек, қалғанын қамтамасыз ету үшін
+pick_vs_second	№2-ге қалай қатысты
+pick_empty	Бір платформа немесе ойынды таңдаңыз
+pick_select_platforms	Қандай ойындарды ойнай аласыз?
+pick_select_games	Ойындарды таңдаңыз
+pick_say_hint	Мысалы: метро бойынша Zelda және GTA 5-ті 400 доллардан аз құрылымда
+pick_say_understood	Білдім
+pick_say_go	Табу
+pick_owned_none	Бірден жоқ
+wiz_q_play	Қандай ойнайсыз?
+wiz_q_where	Қай жерде көбірек ойнайсыз?
+wiz_where_home	Үйде телевизорда
+wiz_where_commute	Жолда
+wiz_where_bed	Кіріп тұр
+wiz_q_hours	Жарық жоқ қанша сағат?
+wiz_hours_2	1–2 сағат
+wiz_hours_4	3–5 сағат
+wiz_hours_8	6+ сағат
+wiz_q_hands	Белгілі етіп
+wiz_hands_small	Кіші
+wiz_hands_normal	Орта
+wiz_hands_big	Большой
+wiz_q_quiet	Тишина және жылтықтың қажеттілігі бар ма?
+wiz_quiet_yes	Жоқ, маңызды
+wiz_quiet_no	Маңызды жоқ
+wiz_q_who	Кім үшін?
+wiz_who_me	Мен үшін
+wiz_who_kid	Балалар үшін
+wiz_q_budget	Бюджет
+wiz_q_setup	Түрлену үшін дайынсызба?

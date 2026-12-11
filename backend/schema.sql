@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS devices(id TEXT PRIMARY KEY, json TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'confirmed', updated_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS drafts(id TEXT PRIMARY KEY, title TEXT NOT NULL, source_url TEXT NOT NULL, lang TEXT, found_at TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'review');
+CREATE TABLE IF NOT EXISTS stores(id TEXT PRIMARY KEY, json TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS tracked_urls(device_id TEXT NOT NULL, store_id TEXT NOT NULL, url TEXT NOT NULL, PRIMARY KEY(device_id, store_id, url));
+CREATE TABLE IF NOT EXISTS offers(id TEXT PRIMARY KEY, device_id TEXT NOT NULL, store_id TEXT NOT NULL, title TEXT, url TEXT NOT NULL, price REAL NOT NULL, currency TEXT NOT NULL, price_kzt REAL NOT NULL, condition TEXT NOT NULL DEFAULT 'new', in_stock INTEGER NOT NULL DEFAULT 1, seller TEXT, rating REAL, confidence REAL NOT NULL, seen_at TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS offers_device ON offers(device_id, price_kzt);
+CREATE TABLE IF NOT EXISTS price_history(device_id TEXT NOT NULL, store_id TEXT NOT NULL, day TEXT NOT NULL, min_kzt REAL NOT NULL, median_kzt REAL NOT NULL, PRIMARY KEY(device_id, store_id, day));
+CREATE TABLE IF NOT EXISTS rates(code TEXT PRIMARY KEY, per_kzt REAL NOT NULL, source TEXT NOT NULL, date TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS news(id TEXT PRIMARY KEY, title TEXT NOT NULL, url TEXT NOT NULL, source TEXT NOT NULL, lang TEXT NOT NULL, published_at TEXT NOT NULL, device_ids TEXT NOT NULL DEFAULT '[]');
+CREATE INDEX IF NOT EXISTS news_pub ON news(published_at DESC);
+CREATE TABLE IF NOT EXISTS meta(key TEXT PRIMARY KEY, value TEXT NOT NULL);

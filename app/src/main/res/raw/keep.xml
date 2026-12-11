@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Строки-теги из данных (pro_*, con_*, pf_*, fw_*, cat_*, …) читаются по имени — не вырезать при shrinkResources. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/*,@raw/empty,@raw/success" />

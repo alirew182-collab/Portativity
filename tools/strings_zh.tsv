@@ -1,0 +1,520 @@
+nav_home	首页
+nav_pick	精选
+nav_catalog	目录
+nav_favorites	已保存
+nav_more	更多
+action_back	返回
+action_skip	跳过
+action_next	下一项
+action_done	完成
+action_retry	重试
+action_compare	对比
+action_save	保存
+action_open	Open
+action_share	Share
+action_clear	Clear
+action_edit	Edit
+action_all	All
+onb_title	Welcome to Portativ
+onb_subtitle	We will find a handheld that runs your games and show where it is cheapest.
+onb_language	Language
+onb_country	Country
+onb_currency	Currency
+onb_start	Start
+home_hello	What are we looking for today?
+home_for_you	为你精选
+home_deals	今日最佳优惠
+home_new	新品上市
+home_drops	收藏中价格下降
+home_news	新闻
+home_quick_pick	1分钟速选
+home_quick_pick_sub	6个问题，立刻得到清单
+data_as_of	数据截至 %1$s
+data_offline	离线模式 — 显示已保存数据
+data_seed	内置数据。价格为制造商建议零售价（≈）
+pick_mode_wizard	向导
+pick_mode_platforms	平台
+pick_mode_games	游戏
+pick_mode_say	说出来
+pick_budget	预算
+pick_budget_value	最多 %1$s
+pick_priority	优先级
+priority_cheap	更便宜
+priority_balance	均衡
+priority_max	最大
+pick_size	大小
+size_any	任意
+size_pocket	口袋
+size_medium	中等
+size_large	大
+pick_tv	需要电视输出
+pick_kid	适合小孩
+pick_flash	可以刷固件
+pick_used	考虑二手
+pick_buy_mode	在哪里购买
+buy_kz	在哈萨克斯坦
+buy_china	从中国
+buy_used	二手
+buy_abroad	海外
+pick_results	结果
+pick_match	%1$d%% match
+pick_why	为什么合适
+pick_warnings	请注意
+pick_more_money	如果添加 %1$s
+pick_pair	最佳搭配
+pick_pair_sub	一台设备无法覆盖全部——这两台一起覆盖 %1$d%% 的你的平台，花费 %2$s
+pick_upgrade	我已经有…
+pick_upgrade_sub	添加什么来覆盖剩余部分
+pick_vs_second	与第#2个的区别
+pick_empty	请选择至少一个平台或游戏
+pick_select_platforms	你想玩什么？
+pick_select_games	选择游戏
+pick_say_hint	例如：我想在地铁上花400美元玩Zelda和GTA 5
+pick_say_understood	我理解了
+pick_say_go	寻找
+pick_owned_none	还没有
+wiz_q_play	你玩什么？
+wiz_q_where	你主要在哪里玩？
+wiz_where_home	在家看电视
+wiz_where_commute	在路上
+wiz_where_bed	在床上
+wiz_q_hours	不充电能玩多久？
+wiz_hours_2	1–2小时
+wiz_hours_4	3–5小时
+wiz_hours_8	6+小时
+wiz_q_hands	手大小
+wiz_hands_small	小
+wiz_hands_normal	普通
+wiz_hands_big	大
+wiz_q_quiet	噪音和发热重要吗?
+wiz_quiet_yes	重要
+wiz_quiet_no	不重要
+wiz_q_who	适合谁?
+wiz_who_me	适合我
+wiz_who_kid	适合小孩
+wiz_q_budget	预算
+wiz_q_setup	愿意折腾吗?
+wiz_setup_yes	是的，我喜欢动手
+wiz_setup_no	我想它直接就能用
+wiz_swipe	滑动或点击选项
+wiz_step	第 %1$d 步，共 %2$d 步
+catalog_search	搜索: Retroid, 掌机, Switch…
+catalog_filters	筛选
+catalog_sort	排序
+sort_power	性能
+sort_price	价格
+sort_value	性能每单位金钱
+sort_new	最新
+sort_weight	重量
+sort_battery	电池
+filter_type	类型
+filter_os	OS
+filter_tv	带电视输出
+filter_firmware	可刷机
+filter_in_stock	在售
+filter_ships_kz	发货至哈萨克斯坦
+filter_max_price	价格不超过 %1$s
+filter_min_power	功率从 %1$d
+catalog_count	%1$d 款
+catalog_empty	未找到结果。尝试移除筛选条件
+cat_pc	PC手柄
+cat_nintendo	Nintendo
+cat_sony	Sony
+cat_android	Android
+cat_linux	Linux retro
+cat_fpga	FPGA
+cat_other	Other
+status_sale	On sale
+status_discontinued	Discontinued
+status_used	Used only
+detail_power	功率
+detail_power_explain	≈ %1$d of 10: index %2$d (Steam Deck = 100)
+detail_power_streaming	Streaming device — plays what runs on your PS5
+detail_power_fpga	FPGA: 准确的硬件模拟，性能无法相比
+detail_runs	运行内容
+detail_specs	规格
+detail_where_buy	哪里购买
+detail_history	价格历史
+detail_firmware	固件
+detail_pros	优点
+detail_cons	缺点
+detail_fits	适合
+detail_not_fits	不适合
+detail_similar	类似
+detail_sources	来源
+detail_checked	已检查 %1$s
+detail_estimate	≈ 估算
+detail_from	从 %1$s
+detail_msrp	MSRP
+detail_variants	变体
+detail_ease	易用性
+detail_track	跟踪价格
+detail_tracking	跟踪价格
+spec_chip	芯片
+spec_ram	RAM
+spec_storage	存储
+spec_screen	屏幕
+spec_weight	重量
+spec_battery	电池
+spec_runtime	续航时间
+spec_tv	TV输出
+spec_os	OS
+spec_year	年份
+spec_brand	品牌
+unit_gb	%1$s GB
+unit_g	%1$d g
+unit_wh	%1$s Wh
+unit_mah	%1$d mAh
+unit_hours	%1$s h
+unit_inch	%1$s″
+unit_hz	%1$d Hz
+yes	是
+no	否
+unknown	未验证
+score_2	很好
+score_1	部分
+score_0	无
+pf_pc_aaa	新AAA PC游戏
+pf_pc_indie	独立及旧PC游戏
+pf_gamepass	Xbox Game Pass
+pf_switch2	Switch 2游戏
+pf_switch1	Switch 1 games
+pf_retro	NES / SNES / Sega / GBA
+pf_ps1	PS1
+pf_n64_dc_psp	N64 / Dreamcast / PSP
+pf_ds_3ds	DS / 3DS
+pf_ps2_gc_wii	PS2 / GameCube / Wii
+pf_vita	PS Vita
+pf_ps3_x360	PS3 / Xbox 360
+pf_ps5_stream	PS5 streaming
+pf_android	Android games
+note_native	native
+note_emulator	via emulator
+note_stream	via streaming
+note_cloud	via cloud
+note_official	official services
+note_partial	not all games, setup needed
+note_none	not supported
+fw_yes	Yes
+fw_modchip	With modchip
+fw_partial	Partly
+fw_no	No
+fw_m_open	Open system: you can install launchers and OSes without hacking.
+fw_m_modchip	Requires a soldered modchip. Risk of damage, voided warranty and online ban.
+fw_m_rcm	Early 2017–20018 revisions are software-exploitable (RCM), later ones need a modchip. Check the serial number.
+fw_m_exploit	软件漏洞跟随社区指南。操作失误可能导致设备损坏；在线服务可能被关闭。
+fw_m_locked	没有官方或安全的方法。不推荐。
+fw_m_limited	引导加载器被锁定；可以安装应用，但无法安装其他操作系统。
+fw_warning	修改固件存在风险。仅使用你拥有的游戏。我们绝不提供盗版链接。
+fw_guide	社区指南
+fw_screen_title	固件和模组
+buy_group_kz	哈萨克斯坦
+buy_group_cn	中国
+buy_group_ru	俄罗斯
+buy_group_us	美国
+buy_group_eu	欧洲
+buy_group_jpkr	日本和韩国
+buy_group_other	Others
+buy_found	价格已找到
+buy_search	商店搜索
+buy_checked_ago	checked %1$d h ago
+buy_cheapest	最便宜
+buy_total	到手 ≈ %1$s
+buy_ships_kz	发往KZ
+buy_needs_proxy	需通过代理
+buy_days	%1$s 天
+buy_affiliate	affiliate link
+buy_proxy_guide_title	如何通过代理下单
+buy_proxy_guide	1) 找到商品并复制链接。2) 粘贴到代理服务中，支付商品+费用。3) 代理收到商品后在仓库检查并发往哈萨克斯坦。4) 支付运费和关税（如有）。查看卖家评分和保修情况。
+buy_risks	风险：保修 %1$s，退货 %2$s
+warranty_official	官方
+warranty_seller	从卖家
+warranty_none	无
+returns_none	无
+buy_no_offers	暂无新价格 — 开启商店搜索
+history_median30	30天中位数
+history_median90	90天中位数
+history_below	低于平时
+history_empty	历史会在多次价格检查后出现
+compare_title	对比
+compare_only_diff	仅差异
+compare_pick	添加 2–4 模型到目录
+compare_verdict	结论
+compare_best_for	%1$s 最适合：%2$s
+chart_title	性能 vs 价格
+chart_hint	向上向右更值
+fav_title	收藏
+fav_empty	用心形收藏模型——价格下跌时我们会通知你
+fav_target	价格低于 %1$s 时通知
+calc_title	落地成本计算器
+calc_price	商品价格
+calc_from	从
+calc_weight	重量, kg
+calc_proxy	转发商, %
+calc_proxy_fixed	固定费用
+calc_shipping	自发货
+calc_shipping_auto	自动 (≈ 按重量)
+calc_item	商品
+calc_ship	运费
+calc_proxy_fee	转发商
+calc_duty	关税
+calc_vat	增值税
+calc_total	总计
+calc_rules	进口规则: %1$s (已检查 %2$s). 请查阅 kgd.gov.kz
+settings_title	设置
+settings_language	语言
+settings_currency	货币
+settings_country	交付国家
+settings_theme	主题
+theme_system	系统
+theme_light	浅色
+theme_dark	深色
+settings_dynamic	Material You 颜色
+settings_refresh	刷新数据
+refresh_6	每6小时
+refresh_12	每12小时
+refresh_24	每日
+settings_notifications	价格通知
+settings_affiliate	affiliate链接
+settings_affiliate_sub	支持项目；始终标注
+settings_analytics	匿名分析
+settings_analytics_sub	无个人数据，可关闭
+settings_how	如何计算
+settings_sources	来源
+settings_privacy	隐私
+settings_cache	清除缓存
+settings_cache_done	缓存已清除
+settings_firmware	固件指南
+settings_calculator	到手成本计算器
+settings_chart	功率/价格图表
+settings_compare	比较
+settings_attribution	许可证和作者
+settings_reduce_motion	动画已由系统设置关闭
+how_title	如何计算
+how_power	功率1–10 = round(10 × √(index / 300))，其中index为相对GPU性能（Steam Deck = 100）来自公开的3DMark Wild Life Extreme / Time Spy结果和评测FPS。平方根平滑了复古设备与顶级PC之间的差距。
+how_match	匹配 = 60% 平台/游戏覆盖 + 15% 预算内价格 + 10% 尺寸 + 15% TV、电池、易用性、噪音。硬性要求（TV、儿童、无模组）会降低评分并添加警告。
+how_price	到手价 = 价格 + 发送到哈萨克斯坦的运费 + 中介（Taobao, Pinduoduo, 1688, Xianyu, Mercari 等） + 超过限额的关税。汇率来自哈萨克斯坦国家银行，备用为俄罗斯央行，交叉验证于欧洲央行。
+how_fps	游戏FPS ≈ 30 × (设备索引 / 游戏要求)，上限为120。Nintendo游戏在Nintendo设备上为「原生」。
+privacy_text	Portativ无需账号且不收集个人数据。保存的项目和设置仅保存在您的设备上。若开启匿名分析，仅发送无标识的屏幕计数器。商店链接在浏览器或商店应用中打开，其自身政策适用。
+sources_title	数据来源
+empty_generic	目前为空
+error_generic	加载失败。显示已保存的数据
+notif_channel	价格
+notif_drop_title	%1$s 降价了
+notif_drop_text	现在 %1$s 价格为 %2$s
+widget_name	Portativ: 价格
+widget_empty	将模型添加到已保存
+widget_best	最佳价格
+cd_favorite	保存
+cd_unfavorite	从已保存中移除
+cd_compare	添加到对比
+cd_power	功率 %1$d / 10
+cd_silhouette	%1$s 外观
+pro_oled	OLED屏幕
+pro_steamos	SteamOS: fast sleep, easy
+pro_value	超高性价比
+pro_battery	长续航
+pro_sleep	瞬间休眠和恢复
+pro_community	庞大社区
+pro_cheap	便宜
+pro_gamepass	Game Pass 和 Xbox app
+pro_all_launchers	所有PC启动器 (Steam, Epic, GOG)
+pro_hz120	流畅120+ Hz屏幕
+pro_ergonomic	舒适握感
+pro_power	非常强大
+pro_haptics	出色的触感和音效
+pro_big_screen	大屏幕
+pro_detach	可拆卸控制器
+pro_vrr	VRR: 无画面撕裂
+pro_modular	模块化设计
+pro_keyboard	内置键盘
+pro_pocket	可放入口袋
+pro_light	轻便
+pro_exclusives	独家游戏
+pro_tv	轻松电视播放
+pro_kid_friendly	儿童友好
+pro_open_fw	易于安装自定义固件
+pro_dual_screen	两个屏幕
+pro_clamshell	翻盖式
+pro_ps_remote	通过Wi-Fi低延迟流式播放PS5
+pro_emu_power	支持至PS2/Switch的模拟
+pro_android_apps	所有Android应用
+pro_4x3	4:3屏幕，适合复古游戏
+pro_gba_style	GBA风格外形
+pro_cartridges	支持原版卡带
+pro_bright	非常清晰的屏幕
+pro_fpga_accuracy	FPGA精度
+pro_premium_build	高端材质
+pro_unique	独家游戏和内置转把
+pro_indie_exclusives	独家独立游戏
+pro_sdk_free	免费SDK用于你的游戏
+con_aaa_low	新AAA低设置
+con_no_gamepass_native	Game Pass仅通过云端
+con_lcd_dim	屏幕昏暗
+con_battery_short	电池寿命短
+con_used_only	仅限二手
+con_windows_ux	Windows搭配手柄体验笨重
+con_pricey	价格高
+con_heavy	沉重
+con_bulky	体积大
+con_import_only	仅限进口
+con_no_pc	不支持PC游戏
+con_games_pricey	游戏价格高
+con_res_low	分辨率低
+con_no_tv	无电视输出
+con_no_detach	控制器不可拆卸
+con_risk_fw	修改固件有风险
+con_no_3d	无3D效果
+con_streaming_only	仅支持PS5流媒体
+con_wifi_needed	需要良好Wi-Fi
+con_ram_price	价格因内存短缺而上涨
+con_ps2_partial	PS2 — 并非全部支持
+con_small_screen	小屏幕
+con_old_android	旧 Android
+con_no_android	无 Android 应用
+con_setup_needed	需设置
+con_only_2d	仅 2D 时代
+con_dock_extra	Dock 单独销售
+con_only_gb	仅 Game Boy / Color
+con_only_exclusives	仅自有游戏
+con_no_backlight	无背光
+reason_covers	支持：%1$s
+reason_budget	在预算内：%1$s
+reason_size	尺寸合适：%1$s″, %2$s
+reason_tv	有电视输出
+reason_battery	电池：%1$s
+reason_easy	易于使用
+reason_power	功率 %1$d/10
+reason_games	游戏：%1$s
+warn_over_budget	超预算 %1$s
+warn_partial	部分：%1$s
+warn_missing	无法运行：%1$s
+warn_no_tv	无电视输出
+warn_kid	对孩子稍复杂
+warn_needs_flash	部分平台需要修改
+warn_used	购买二手：检查状态
+warn_import	进口：更慢，无本地保修
+warn_heavy	床或旅行时较重
+warn_battery	电池可能无法持续 %1$s
+warn_noisy	可能噪音大且发热
+diff_cheaper	便宜 %1$s
+diff_pricier	贵 %1$s
+diff_stronger	更强 %1$d
+diff_weaker	更弱 %1$d
+diff_lighter	轻 %1$d g
+diff_heavier	重 %1$d g
+diff_bigger	屏幕更大 %1$s″
+diff_smaller	屏幕更小 %1$s″
+fps_native	原生
+fps_stream	流 ≈60
+fps_value	≈%1$d FPS
+fps_no	无法运行
+fit_who_pc	想要将 Steam/Xbox 库带到身边的用户
+fit_who_retro	复古和模拟爱好者
+fit_who_nintendo	任天堂粉丝和家庭
+fit_who_stream	PS5 用户
+fit_who_pocket	通勤者
+fit_who_budget	预算紧张的用户
+fit_who_tv	也喜欢在电视上玩游戏的用户
+notfit_heavy	躺着或在移动中玩游戏的人
+notfit_pricey	那些想省钱的人
+notfit_weak	期待新AAA游戏的人
+notfit_nopc	拥有Steam库的人
+notfit_stream	没有PS5的人
+notfit_setup	不想动手设置的人
+country_kz	哈萨克斯坦
+country_ru	俄罗斯
+country_us	USA
+country_cn	中国
+country_de	德国
+country_other	其他
+lang_ru	Русский
+lang_en	English
+lang_zh	中文
+lang_kk	Қазақша
+news_empty	新闻连接服务器后将显示
+deals_empty	优惠活动出现时，服务器已收集价格历史数据
+attrib_text	Unbounded 和 Manrope 字体 — SIL Open Font License 1.1 (Google Fonts)。图标 — Material Symbols，Apache 2.0。主机轮廓和动画为原创。中文文本使用系统 Noto CJK 字体。详情请见仓库中的 ATTRIBUTION.md。
+nav_pick	选机
+nav_favorites	收藏
+action_open	打开
+action_share	分享
+action_clear	清除
+action_edit	编辑
+action_all	全部
+onb_title	欢迎使用 Portativ
+onb_subtitle	帮你找到能流畅运行你想玩的游戏的掌机，并告诉你哪里买最便宜。
+onb_language	语言
+onb_country	国家
+onb_currency	货币
+onb_start	开始
+home_hello	今天想找什么？
+pick_match	匹配度 %1$d%%
+pick_vs_second	与第 2 名的区别
+pick_say_hint	例如：想在地铁上玩塞尔达和 GTA 5，预算 3000 元以内
+pick_say_understood	我的理解
+pick_say_go	开始推荐
+sort_value	性价比
+filter_os	系统
+filter_min_power	性能不低于 %1$d
+cat_pc	PC 掌机
+cat_linux	Linux 复古掌机
+cat_other	其他
+status_sale	在售
+status_discontinued	已停产
+status_used	仅二手
+detail_power	性能
+detail_power_explain	≈ %1$d/10：指数 %2$d（Steam Deck = 100）
+detail_power_streaming	串流设备——运行的是你 PS5 上的游戏
+detail_power_fpga	FPGA：硬件级精确模拟，性能不可直接比较
+detail_runs	能玩什么
+detail_where_buy	在哪买
+detail_from	%1$s 起
+detail_msrp	建议零售价
+detail_tracking	正在跟踪价格
+spec_ram	内存
+spec_tv	电视输出
+spec_os	系统
+pf_switch1	Switch 1 游戏
+pf_ps5_stream	PS5 串流
+pf_android	安卓游戏
+note_native	原生
+note_emulator	通过模拟器
+note_stream	通过串流
+note_cloud	通过云游戏
+note_official	官方服务
+note_partial	并非全部游戏，需要设置
+note_none	不支持
+fw_yes	可以
+fw_modchip	需要改装芯片
+fw_partial	部分可以
+fw_no	不可以
+fw_m_open	系统开放：无需破解即可安装第三方前端和系统。
+fw_m_modchip	需要焊接改装芯片。有损坏主机、失去保修和被封禁联网的风险。
+fw_m_rcm	2017–2018 年早期版本可软件破解（RCM），后期版本只能用改装芯片。请核对序列号。
+fw_m_exploit	按社区指南进行软件破解。操作失误可能变砖；在线服务可能无法使用。
+buy_group_other	其他
+buy_checked_ago	%1$d 小时前核实
+buy_needs_proxy	需通过代购
+buy_affiliate	推广链接
+compare_pick	从目录中添加 2–4 款机型
+chart_title	性能与价格
+chart_hint	越靠左上越划算
+calc_proxy	代购费, %
+calc_proxy_fee	代购费
+calc_shipping	自定义运费
+settings_affiliate	推广链接
+settings_chart	性能/价格图
+settings_calculator	到手价计算器
+calc_title	到手价计算器
+how_power	性能 1–10 = round(10 × √(指数 / 300))，指数为相对 GPU 性能（Steam Deck = 100），来自公开的 3DMark Wild Life Extreme / Time Spy 成绩和评测帧数。开方可缩小复古掌机与顶级 PC 掌机之间的差距。
+cd_power	性能 %1$d / 10
+reason_power	性能 %1$d/10
+pro_steamos	SteamOS：快速休眠，好上手
+con_weak_3d	3D 性能弱
+country_us	美国
+deals_empty	服务器收集到价格历史后将显示优惠
+news_empty	连接服务器后将显示新闻
+fps_stream	串流 ≈60
+warn_needs_flash	部分平台需要破解
+pick_flash	接受刷机/破解

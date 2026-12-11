@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"><channel><title>Official exchange rates of National Bank of Kazakhstan</title>
+<item><fulltitle>ДОЛЛАР США</fulltitle><title>USD</title><pubDate>11.12.26</pubDate><description>517.42</description><quant>1</quant><index>DOWN</index><change>-1.03</change></item>
+<item><fulltitle>ЕВРО</fulltitle><title>EUR</title><pubDate>11.12.26</pubDate><description>559.85</description><quant>1</quant><index>UP</index><change>0.51</change></item>
+<item><fulltitle>РОССИЙСКИЙ РУБЛЬ</fulltitle><title>RUB</title><pubDate>11.12.26</pubDate><description>6.61</description><quant>1</quant><index>DOWN</index><change>-0.02</change></item>
+<item><fulltitle>КИТАЙСКИЙ ЮАНЬ</fulltitle><title>CNY</title><pubDate>11.12.26</pubDate><description>72.07</description><quant>1</quant><index>DOWN</index><change>-0.1</change></item>
+<item><fulltitle>ЯПОНСКИХ ИЕН</fulltitle><title>JPY</title><pubDate>11.12.26</pubDate><description>32.08</description><quant>10</quant><index>UP</index><change>0.02</change></item>
+<item><fulltitle>ВОН</fulltitle><title>KRW</title><pubDate>11.12.26</pubDate><description>35.12</description><quant>100</quant><index>UP</index><change>0.01</change></item>
+<item><fulltitle>ТУРЕЦКАЯ ЛИРА</fulltitle><title>TRY</title><pubDate>11.12.26</pubDate><description>11.68</description><quant>1</quant><index>DOWN</index><change>-0.03</change></item>
+<item><fulltitle>ДИРХАМ ОАЭ</fulltitle><title>AED</title><pubDate>11.12.26</pubDate><description>140.88</description><quant>1</quant><index>DOWN</index><change>-0.28</change></item>
+<item><fulltitle>ИНДИЙСКИХ РУПИЙ</fulltitle><title>INR</title><pubDate>11.12.26</pubDate><description>58.31</description><quant>10</quant><index>DOWN</index><change>-0.1</change></item>
+<item><fulltitle>ФУНТ СТЕРЛИНГОВ</fulltitle><title>GBP</title><pubDate>11.12.26</pubDate><description>670.11</description><quant>1</quant><index>UP</index><change>0.3</change></item>
+</channel></rss>
